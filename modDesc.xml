@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+    <author>Ritter</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Top of the Hour</en>
+    </title>
+    <description>
+        <en><![CDATA[
+Skip ahead to the next whole hour with one key.
+
+Press the key on foot or in a vehicle. Time passes the same way as when you sleep, and your time scale goes back to what it was.
+
+Features:
+- One key fast-forwards game time to the next whole hour.
+- Alt+T is the default key, and you can change it in the controls settings.
+
+Notes:
+- AI helpers and vehicles move in real time, so a helper gets under a second of work done in the skipped hour, as with sleep.
+- The time scale in the HUD shows a very high value for a moment.
+- Single player only.
+
+Source: https://github.com/rittermod/FS25_TopOfTheHour
+
+Changelog:
+1.0.0.0:
+- Added the Alt+T key, which fast-forwards game time to the next whole hour and then restores your time scale
+- Added German and French machine translations of the mod description and the skip key name, open to corrections from native speakers
+        ]]></en>
+        <de><![CDATA[
+Spring per Tastendruck zur nächsten vollen Stunde.
+
+Die Taste funktioniert zu Fuß und im Fahrzeug. Die Zeit vergeht wie beim Schlafen, und danach gilt wieder deine bisherige Zeitskalierung.
+
+Funktionen:
+- Eine Taste spult die Spielzeit bis zur nächsten vollen Stunde vor.
+- Alt+T ist die Standard-Tastenkombination, und du kannst sie in den Steuerungseinstellungen ändern.
+
+Hinweise:
+- KI-Helfer und Fahrzeuge bewegen sich in Echtzeit. Wie beim Schlafen arbeitet ein Helfer in der übersprungenen Stunde daher weniger als eine Sekunde lang.
+- Im HUD wird kurz ein sehr hoher Wert für die Zeitskalierung angezeigt.
+- Nur Einzelspieler.
+
+Quelle: https://github.com/rittermod/FS25_TopOfTheHour
+        ]]></de>
+        <fr><![CDATA[
+Passez à la prochaine heure pleine avec une seule touche.
+
+Le raccourci fonctionne à pied comme en véhicule. Le temps s'écoule comme lorsque vous dormez, puis votre échelle de temps revient à sa valeur précédente.
+
+Fonctionnalités :
+- Une touche fait avancer le temps de jeu jusqu'à la prochaine heure pleine.
+- Alt+T est le raccourci par défaut, et vous pouvez le modifier dans les paramètres des commandes.
+
+Remarques :
+- Les ouvriers IA et les véhicules se déplacent en temps réel : pendant l'heure passée en accéléré, un ouvrier effectue donc moins d'une seconde de travail, comme lorsque vous dormez.
+- Le HUD affiche brièvement une valeur très élevée pour l'échelle de temps.
+- Solo uniquement.
+
+Source : https://github.com/rittermod/FS25_TopOfTheHour
+        ]]></fr>
+    </description>
+
+    <iconFilename>icon_topOfTheHour.dds</iconFilename>
+    <multiplayer supported="false"/>
+
+    <l10n>
+        <text name="input_RM_TOPOFTHEHOUR_SKIP">
+            <en>Skip to the next hour</en>
+            <de>Zur nächsten Stunde springen</de>
+            <fr>Passer à l'heure suivante</fr>
+        </text>
+    </l10n>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/main.lua"/>
+    </extraSourceFiles>
+
+    <actions>
+        <action name="RM_TOPOFTHEHOUR_SKIP"/>
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="RM_TOPOFTHEHOUR_SKIP">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_t"/>
+        </actionBinding>
+    </inputBinding>
+</modDesc>
